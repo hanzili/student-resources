@@ -24,6 +24,8 @@ Hi there! Welcome to this guide I've prepared on internships!
 
 * Use [myFuture](https://caps.myfuture.mcgill.ca/students/?signin_tab=0) to see available opportunities in Montreal and even other cities and countries!
 
+* Check [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) for Canada-specific internships, co-ops, new grad, junior, and entry-level roles across engineering, software, finance, business, sciences, and other student-friendly fields. It is a free board that refreshes daily and also has a [Montreal page](https://jobs.hanzilla.co/locations/montreal/) for local roles.
+
 * Network! Family, friends, friends of family, family of friends, friends of friends are all excellent resources when it comes to search for internship opportunities. They may be able to hook you up with someone they know for a job you're interested in!
 
 * Go to [TechFair](https://www.mcgill.ca/careers4engineers/techfair) and other networking events around campus such as speed networkings organised by POWE, SEAM, ECSESS and CSUS to build up your network!
